@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Jiaxun Li
 
-<!--
-**Jiaxun0520/Jiaxun0520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science student at Brooklyn College**  
+Java • C++ • Python (learning) • SQL • Linux
 
-Here are some ideas to get you started:
+I enjoy building practical tools that solve everyday problems. My current focus is Python automation, data analysis, and network troubleshooting. I’m documenting my progress through small, independently testable projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current focus
+
+- Learning Python through hands-on development, testing, and documentation.
+- Applying my computer science background in data structures, algorithms, databases, and robotics.
+- Exploring automation for repetitive tasks and tools that make technical problems easier to diagnose.
+
+### Project roadmap
+
+| Project | What I’m building | Status |
+|---|---|---|
+| CSV Report Toolkit | Clean tabular data and generate useful reports | In progress |
+| Network Health Check | Diagnose DNS and HTTP connectivity issues | In progress |
+| Portfolio Tracker | Analyze sample investment data and visualize results | In progress |
+
+### Technical interests
+
+- **Programming:** Java, C++, Python (learning)
+- **Data:** SQL, data structures, algorithms
+- **Systems:** Linux, WSL, DNS, networking
+
+I’m open to learning opportunities, internships, and collaboration on practical projects.
