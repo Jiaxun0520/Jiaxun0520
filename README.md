@@ -15,9 +15,9 @@ I enjoy building practical tools that solve everyday problems. My current focus 
 
 | Project | What I’m building | Status |
 |---|---|---|
-| CSV Report Toolkit | Clean tabular data and generate useful reports | In progress |
-| Network Health Check | Diagnose DNS and HTTP connectivity issues | In progress |
-| Portfolio Tracker | Analyze sample investment data and visualize results | In progress |
+| [CSV Report Toolkit](https://github.com/Jiaxun0520/csv-report-toolkit) | Clean tabular data and generate useful reports | In progress |
+| [Network Health Check](https://github.com/Jiaxun0520/network-health-check) | Diagnose DNS and HTTP connectivity issues | In progress |
+| [Portfolio Tracker](https://github.com/Jiaxun0520/portfolio-tracker) | Analyze sample investment data and visualize results | In progress |
 
 ### Technical interests
 
